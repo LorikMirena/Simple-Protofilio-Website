@@ -16,7 +16,7 @@ navigate("/ContactMe");
 
 function DownloadCv() {
   const link = document.createElement('a');
-  link.href = '/Lorik_Mirena_FlowCV_Resume_2026-03-06.pdf';
+  link.href = '/Lorik_Mirena_FlowCv_Resume_2026-04-08.pdf';
   link.download = 'Lorik_Mirena_CV.pdf';
   link.click();
 }

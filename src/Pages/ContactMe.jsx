@@ -8,18 +8,18 @@ export function ContactMe() {
 const form = useRef();
 
 const sendEmail = (e) => {
-    e.preventDefault(); // Prevent page reload
+    e.preventDefault(); 
 
     emailjs.sendForm(
-      'service_doln836',   // Replace with your Service ID
-      'template_bbdjtrs',  // Replace with your Template ID
+      'service_doln836',   
+      'template_bbdjtrs',  
       form.current,
-      'L_jdN1nuUj180s_aZ'    // Replace with your Public Key
+      'L_jdN1nuUj180s_aZ'    
     )
     .then((result) => {
         console.log(result.text);
         alert('Message sent! ✅');
-        e.target.reset(); // Clear form after sending
+        e.target.reset(); 
     }, (error) => {
         console.log(error.text);
         alert('Failed to send message ❌');
