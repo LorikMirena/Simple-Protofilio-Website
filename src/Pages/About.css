@@ -42,8 +42,8 @@ margin-right: 50px;
 
 .HTML2 {
   width:450px;
-  margin-top: 250px;
-  margin-left: 150px;
+  margin-top: 230px;
+  margin-left: 20px;
     transition: transform 0.3s ease, filter 0.3s ease;
   cursor: pointer;
   display:inline-block;
